@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+final_model/
+checkpoints/
+dataset/
+
+*.zip
+*.wav
+*.mp3
+
+.ipynb_checkpoints/
